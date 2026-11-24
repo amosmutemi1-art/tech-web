@@ -1,0 +1,26 @@
+[
+  {
+    "id": "INQ-9481",
+    "name": "Sarah Jenkins",
+    "email": "sarah.j@luminafintech.io",
+    "company": "Lumina Fintech",
+    "service": "Custom Web Application",
+    "budget": "$5,000 - $10,000",
+    "timeline": "4-6 Weeks",
+    "message": "We need a streamlined customer portal for our investment dashboard. Our goal is 1-click reports without confusing bloat.",
+    "status": "New",
+    "created_at": "2026-11-16 14:22:10"
+  },
+  {
+    "id": "INQ-8320",
+    "name": "Marcus Vance",
+    "email": "m.vance@supplybridge.com",
+    "company": "SupplyBridge Logistics",
+    "service": "Workflow & API Automation",
+    "budget": "$10,000 - $25,000",
+    "timeline": "2-4 Weeks",
+    "message": "We want to sync inventory data between our ERP and Shopify automatically every 10 minutes.",
+    "status": "Contacted",
+    "created_at": "2026-11-15 09:15:40"
+  }
+]
