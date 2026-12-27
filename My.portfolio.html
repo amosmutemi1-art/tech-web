@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en"DB64-F61C
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Amos Mutemi Musyoka | Computer Science Student</title>
+<meta name="description" content="Portfolio of Amos Mutemi Musyoka, computer science student at East African University.">
+<style>
+  :root{
+    --bg:#f2f5f1; --ink:#14231c; --muted:#506157; --line:#c9d3cb;
+    --accent:#1f6f54; --accent-ink:#ffffff; --panel:#e5ebe4;
+  }
+  @media (prefers-color-scheme:dark){
+    :root{--bg:#0f1a15; --ink:#e6eee8; --muted:#9bb0a3; --line:#27382f; --accent:#5fc59b; --accent-ink:#0f1a15; --panel:#16251e;}
+  }
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  body{font-family:Georgia,"Times New Roman",serif;background:var(--bg);color:var(--ink);line-height:1.65;font-size:18px}
+  a{color:var(--accent)}
+  a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+  nav{border-bottom:1px solid var(--line);position:sticky;top:0;background:var(--bg);z-index:5}
+  nav .wrap{display:flex;justify-content:space-between;align-items:center;padding-top:14px;padding-bottom:14px;flex-wrap:wrap;gap:8px}
+  nav strong{font-size:1.05rem}
+  nav ul{display:flex;gap:20px;list-style:none;font-family:system-ui,sans-serif;font-size:.95rem}
+  nav a{text-decoration:none;color:var(--muted)}
+  nav a:hover{color:var(--accent)}
+  header.hero{padding:96px 0 72px}
+  .hero h1{font-size:clamp(2.6rem,8vw,5.2rem);line-height:1.02;letter-spacing:-.02em;font-weight:700;max-width:12ch}
+  .hero p{max-width:34em;margin-top:24px;color:var(--muted);font-size:1.15rem}
+  .btns{margin-top:32px;display:flex;gap:12px;flex-wrap:wrap;font-family:system-ui,sans-serif}
+  .btn{display:inline-block;padding:12px 22px;border-radius:6px;text-decoration:none;font-weight:600;font-size:.95rem}
+  .btn.primary{background:var(--accent);color:var(--accent-ink)}
+  .btn.ghost{border:1.5px solid var(--ink);color:var(--ink)}
+  .btn:hover{opacity:.88}
+  section{padding:64px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.9rem;margin-bottom:28px;letter-spacing:-.01em}
+  .about{display:grid;grid-template-columns:1fr;gap:20px;max-width:40em}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:20px}
+  .card{background:var(--panel);padding:24px;border-radius:4px;border-left:4px solid var(--accent)}
+  .card h3{font-size:1.15rem;margin-bottom:8px}
+  .card p{color:var(--muted);font-size:.98rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px;font-family:system-ui,sans-serif;font-size:.8rem}
+  .tags span{border:1px solid var(--line);padding:3px 10px;border-radius:99px;color:var(--muted)}
+  .skills{display:flex;flex-wrap:wrap;gap:10px;font-family:system-ui,sans-serif}
+  .skills span{background:var(--panel);padding:8px 16px;border-radius:6px;font-size:.95rem}
+  .timeline{list-style:none;border-left:2px solid var(--line);padding-left:24px}
+  .timeline li{margin-bottom:24px;position:relative}
+  .timeline li::before{content:"";position:absolute;left:-31px;top:9px;width:12px;height:12px;border-radius:50%;background:var(--accent)}
+  .timeline .when{font-family:system-ui,sans-serif;font-size:.85rem;color:var(--muted)}
+  form{display:grid;gap:14px;max-width:520px;font-family:system-ui,sans-serif}
+  label{font-size:.9rem;font-weight:600}
+  input,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);font:inherit;font-size:1rem;margin-top:4px}
+  textarea{min-height:120px;resize:vertical}
+  button{cursor:pointer;border:0;font:inherit;font-weight:600;padding:12px 22px;border-radius:6px;background:var(--accent);color:var(--accent-ink);justify-self:start}
+  #note{font-size:.95rem;color:var(--accent);min-height:1.4em}
+  .contact-list{list-style:none;margin-bottom:28px;font-family:system-ui,sans-serif}
+  .contact-list li{margin-bottom:6px}
+  footer{border-top:1px solid var(--line);padding:28px 0;color:var(--muted);font-family:system-ui,sans-serif;font-size:.9rem}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <strong>Amos Mutemi</strong>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <h1>Amos Mutemi Musyoka</h1>
+    <p>Computer science student at East African University, building web and database projects and learning how software is designed from the ground up.</p>
+    <div class="btns">
+      <a class="btn primary" href="#projects">See my projects</a>
+      <a class="btn ghost" href="#contact">Get in touch</a>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="wrap">
+    <h2>About me</h2>
+    <div class="about">
+      <p>I am studying computer science at East African University, where I started in 2025 and expect to graduate in 2028. My coursework covers internet programming, databases, operating systems, data communication, systems analysis and management information systems.</p>
+      <p>I enjoy turning ideas into working programs, and I am looking for internship and attachment opportunities where I can learn from a team and contribute.</p>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Projects</h2>
+    <div class="grid">
+      <article class="card">
+        <h3>Personal portfolio website</h3>
+        <p>The site you are on: a responsive, single-page portfolio written in plain HTML and CSS.</p>
+        <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
+      </article>
+      <article class="card">
+        <h3>Project title two</h3>
+        <p>Replace this with a short description of a project: what it does and what you built.</p>
+        <div class="tags"><span>Tech used</span></div>
+      </article>
+      <article class="card">
+        <h3>Project title three</h3>
+        <p>Add a link to your code on GitHub or a live demo here once it is ready.</p>
+        <div class="tags"><span>Tech used</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="skills">
+  <div class="wrap">
+    <h2>Skills</h2>
+    <div class="skills">
+      <span>HTML</span><span>CSS</span><span>JavaScript</span><span>SQL and databases</span>
+      <span>Systems analysis</span><span>Operating systems</span><span>Networking basics</span><span>Teamwork</span>
+    </div>
+  </div>
+</section>
+
+<section id="education">
+  <div class="wrap">
+    <h2>Education</h2>
+    <ul class="timeline">
+      <li>
+        <div class="when">2025 to 2028</div>
+        <strong>BSc Computer Science, East African University</strong>
+      </li>
+      <li>
+        <div class="when">2021 to 2024</div>
+        <strong>Secondary school (KCSE)</strong>
+      </li>
+      <li>
+        <div class="when">2012 to 2020</div>
+        <strong>Primary school (KCPE)</strong>
+      </li>
+    </ul>
+    <p style="margin-top:8px;color:var(--muted)">Outside class: table tennis.</p>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <h2>Contact</h2>
+    <ul class="contact-list">
+      <li>Email: <a href="mailto:amosmutemi1@gmail.com">amosmutemi1@gmail.com</a></li>
+      <li>Phone: <a href="tel:+254110756663">0110 756 663</a></li>
+    </ul>
+    <form id="f">
+      <div><label for="n">Your name</label><input id="n" required></div>
+      <div><label for="m">Message</label><textarea id="m" required></textarea></div>
+      <button type="submit">Send by email</button>
+      <p id="note" role="status"></p>
+    </form>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">&copy; <span id="y">2026</span> Amos Mutemi Musyoka</div>
+</footer>
+
+<script>
+  document.getElementById('y').textContent = new Date().getFullYear();
+  document.getElementById('f').addEventListener('submit', function(e){
+    e.preventDefault();
+    var n = document.getElementById('n').value.trim();
+    var m = document.getElementById('m').value.trim();
+    window.location.href = 'mailto:amosmutemi1@gmail.com?subject=' +
+      encodeURIComponent('Portfolio message from ' + n) + '&body=' + encodeURIComponent(m);
+    document.getElementById('note').textContent = 'Opening your email app...';
+  });
+</script>
+</body>
+</html>
